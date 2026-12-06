@@ -1,6 +1,6 @@
 {
   "score": 27,
-  "lastUpdated": "2026-12-05",
+  "lastUpdated": "2026-12-06",
   "summary": {
     "en": "The market is in a cool zone with prices below long-term averages. Historically, similar phases have been accumulation periods, though downside risk remains.",
     "zh": "市场处于偏冷区域，价格低于长期均值。历史上类似阶段往往是长期积累的时期，但下行风险仍然存在。"
@@ -9,49 +9,49 @@
     {
       "key": "fear_greed",
       "status": "cold",
-      "value": 9,
+      "value": 8,
       "en": {
         "name": "Fear & Greed",
-        "note": "9/100, Extreme Fear"
+        "note": "8/100, Extreme Fear"
       },
       "zh": {
         "name": "恐惧贪婪",
-        "note": "9/100, 极度恐惧"
+        "note": "8/100, 极度恐惧"
       }
     },
     {
       "key": "price_200dma",
       "status": "cold",
-      "value": -39.5,
+      "value": -34.0,
       "en": {
         "name": "Price vs 200DMA",
-        "note": "40% below 200DMA"
+        "note": "34% below 200DMA"
       },
       "zh": {
         "name": "价格vs均线",
-        "note": "下方 40%"
+        "note": "下方 34%"
       }
     },
     {
       "key": "dominance",
-      "status": "neutral",
-      "value": 53.0,
+      "status": "cool",
+      "value": 54.7,
       "en": {
         "name": "BTC Dominance",
-        "note": "53.0%, normal"
+        "note": "54.7%, normal"
       },
       "zh": {
         "name": "BTC占比",
-        "note": "53.0%，正常"
+        "note": "54.7%，正常"
       }
     }
   ],
   "raw": {
-    "btc_price": 42839,
-    "ma_200": 70866,
-    "fear_greed": 9,
-    "deviation_pct": -39.55,
+    "btc_price": 46697,
+    "ma_200": 70713,
+    "fear_greed": 8,
+    "deviation_pct": -33.96,
     "funding_rate": null,
-    "btc_dominance": 52.97
+    "btc_dominance": 54.69
   }
 }
